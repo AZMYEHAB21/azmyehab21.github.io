@@ -1,0 +1,16 @@
+{
+  "name":"AZMY EHAB | Official Website",
+  "short_name":"AZMY EHAB",
+  "start_url":"/",
+  "scope":"/",
+  "lang":"ar",
+  "dir":"rtl",
+  "display":"standalone",
+  "background_color":"#050912",
+  "theme_color":"#050912",
+  "icons":[
+    {"src":"/favicon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"/favicon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"/favicon-maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}
